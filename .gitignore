@@ -1,0 +1,18 @@
+# Rust
+target/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# AoC-Inputs (nicht weiterverbreiten)
+*/input.txt
+
+# Lokales/Editor
+.env
+.idea/
+.DS_Store
